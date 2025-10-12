@@ -1,0 +1,4 @@
+fastmcp
+bcrypt
+pyjwt
+python-dotenv
