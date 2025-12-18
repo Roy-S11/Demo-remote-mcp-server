@@ -1,0 +1,40 @@
+{
+  "categories": {
+    "Food": {
+      "subcategories": ["Groceries", "Dining out", "Sweets", "Snacks", "Breakfast", "Lunch", "Dinner"],
+      "emoji": "🍔"
+    },
+    "Transportation": {
+      "subcategories": ["Cab", "Bus", "Metro", "Train", "Auto", "Petrol", "Parking"],
+      "emoji": "🚗"
+    },
+    "Healthcare": {
+      "subcategories": ["Medicine", "Doctor visit", "Lab tests", "Hospital"],
+      "emoji": "⚕️"
+    },
+    "Education": {
+      "subcategories": ["Books", "Online courses", "Tuition", "Stationery"],
+      "emoji": "📚"
+    },
+    "Shopping": {
+      "subcategories": ["Clothes", "Electronics", "Personal care", "Gifts"],
+      "emoji": "🛍️"
+    },
+    "Bills": {
+      "subcategories": ["Electricity", "Internet", "Phone", "Water", "Gas"],
+      "emoji": "💡"
+    },
+    "Entertainment": {
+      "subcategories": ["Movies", "Games", "Subscriptions", "Events"],
+      "emoji": "🎬"
+    },
+    "Beverages": {
+      "subcategories": ["Coffee", "Tea", "Milk", "Juice", "Water"],
+      "emoji": "☕"
+    },
+    "Other": {
+      "subcategories": ["Miscellaneous"],
+      "emoji": "📦"
+    }
+  }
+}
